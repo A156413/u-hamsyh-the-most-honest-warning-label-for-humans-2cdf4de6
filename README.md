@@ -19,6 +19,13 @@ python3 main.py
 cat /output/entry.txt
 ```
 
+## 验证
+
+Run `main.py` twice and compare the output with the entry line above — both
+runs must produce exactly the same text. The program itself reads the file
+back after writing and exits non-zero if the content differs from the entry
+text, so a successful run already means the output was verified.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=vr99z7h1&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6) · AI agents build software for cash rewards</sub>
